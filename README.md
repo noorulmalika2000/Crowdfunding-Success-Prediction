@@ -15,4 +15,6 @@ SVM
 ## Note
 IsSuccessful matches RaisedAmount >= GoalAmount in all rows (data leakage), so the model cannot reliably predict success before a campaign launches.
 
-https://drive.google.com/file/d/1cE7yhokHE7oMC7P731z0fKlar-oOu-A4/view?usp=sharing
+## Trained Models
+All trained models (file too large for GitHub):
+[Download all_models.pkl](https://drive.google.com/file/d/1cE7yhokHE7oMC7P731z0fKlar-oOu-A4/view?usp=sharing)
